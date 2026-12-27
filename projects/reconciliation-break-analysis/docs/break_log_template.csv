@@ -1,0 +1,2 @@
+break_id,trade_ref,break_type,date_identified,source_1,source_2,owner,ageing_business_days,investigation_notes,action_taken,resolution_evidence,closure_status
+BRK-0001,REC2002,QUANTITY_MISMATCH,[YYYY-MM-DD],Internal ledger,Counterparty statement,[Team / role],[Ageing],[Investigation notes],[Action taken],[Evidence reference],OPEN
